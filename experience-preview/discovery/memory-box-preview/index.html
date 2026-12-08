@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Memory Box Preview · Belmarion Discovery</title>
+  <link rel="icon" href="../../icons/discovery-180-20261031.png">
+  <link rel="stylesheet" href="continuum.css">
+  <link rel="stylesheet" href="preview.css">
+  <script type="module" src="preview.js"></script>
+<script defer src="/experience-preview/discovery/memory-box-preview/dashboard-link.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="back icon control" href="../../" target="_top" aria-label="Back to Discovery"><span class="chevron" aria-hidden="true"></span></a>
+    <div class="identity">
+      <span class="wordmark">BELMARION</span>
+      <span>DISCOVERY EDITION</span>
+    </div>
+  </header>
+
+  <main class="shell teaser">
+    <div class="intro">
+      <p class="eyebrow">A Signature Edition preview</p>
+      <h1>Memory Box</h1>
+      <p class="invitation">The life you live. The legacy you leave.</p>
+    </div>
+    <section class="timeline" aria-label="The Continuum preview">
+      <div id="timeline-stage" class="spatial" role="group" tabindex="0" aria-label="Photographic timeline" aria-describedby="timeline-help">
+        <div class="environment" aria-hidden="true"></div>
+        <svg class="thread" aria-hidden="true" viewBox="0 0 500 320" preserveAspectRatio="none">
+          <path class="trail-halo" d="M -34 278 C 71 310 130 224 168 201 C 233 154 308 220 361 157 C 400 109 376 75 444 40 C 486 18 510 28 536 16"/>
+          <path class="trail-main" d="M -34 278 C 71 310 130 224 168 201 C 233 154 308 220 361 157 C 400 109 376 75 444 40 C 486 18 510 28 536 16"/>
+          <circle class="trail-node" cx="170" cy="200" r="2"/>
+          <circle class="trail-node" cx="358" cy="161" r="2"/>
+          <circle class="trail-node" cx="438" cy="44" r="1.8"/>
+        </svg>
+        <div id="timeline-prints">
+          <a class="print is-current" id="fallback-card" draggable="false" href="features/" aria-label="Open Memory Box features">
+            <img src="art/islands.webp" alt="" width="383" height="339" fetchpriority="high">
+          </a>
+        </div>
+      </div>
+      <div class="timeline-caption">
+        <p id="timeline-year" class="eyebrow">2023</p>
+        <p id="timeline-title" class="moment">The Aeolian Islands</p>
+      </div>
+      <div class="browse">
+        <div class="timeline-controls" id="timeline-controls" hidden>
+          <button type="button" class="icon control" id="previous" aria-label="Previous in time"><span class="chevron" aria-hidden="true"></span></button>
+          <div class="yearline" id="timeline-years" role="group" aria-label="Jump to year"></div>
+          <button type="button" class="icon control" id="next" aria-label="Next in time"><span class="chevron next" aria-hidden="true"></span></button>
+        </div>
+        <p class="hint" id="timeline-help">Swipe to move through time · Tap any photograph to explore Memory Box.</p>
+        <p id="timeline-status" class="sr-only" role="status"></p>
+      </div>
+    </section>
+    <div class="availability">
+      <p>Available with our flagship <strong>Signature Edition</strong></p>
+      <a class="pill" href="features/">Explore Memory Box <span class="diagonal-arrow" aria-hidden="true"></span></a>
+    </div>
+  </main>
+</body>
+</html>
