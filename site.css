@@ -127,3 +127,6 @@
 .menu a:hover,.menu a:focus-visible{color:#F7EAD0}
 
 @media(min-width:768px){.menu a{font-size:18px}}
+
+/* Homepage proposition: immediate clarity beneath the existing tagline. */
+.brand .brand-proposition{width:100%;max-width:56ch;margin:18px 0 0;color:var(--quiet);font:400 clamp(15px,2.4vw,17px)/1.6 var(--sans);letter-spacing:0;text-align:center;overflow-wrap:break-word}
